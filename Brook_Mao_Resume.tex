@@ -139,25 +139,37 @@
 \resumeSubheading
 {Software Engineer Intern}{May 2025 -- Aug 2026}
 {Microchip Technology Inc.}{Toronto, Canada}
+% Optional details for tailoring, kept out of the bullets for readability:
+%   The IDE is an Electron desktop app (Theia runs on Electron).
+%   Upstream Theia: 1 merged PR (eclipse-theia/theia#16439, fixing the missing exit confirmation on Windows) plus
+%     bug reports (#16436, #17894).
+%   Claude Code: Theia v1.65+ ships a native Claude Code integration (an @ClaudeCode agent in the chat view, with its
+%     edits reviewed in the IDE's diff editor). The other team's tool is the AI coding assistant for SmartHLS
+%     (Microchip's high-level synthesis tool), built on Claude Code.
+%   Upgrades: Theia from about v1.64 to v1.68/1.69, which brought in the Claude Code integration.
+%   Remote SSH: Theia's remote SSH copies the IDE backend to the server; Brook made it work for this app (finding the
+%     Python CLI backend the IDE calls on the server, setting environment variables, etc.).
+%   Debug extensions: fixed Clangd bugs; upgraded cdt-gdb-vscode to a version with a fix and removed the redundant
+%     WebFreak debug extension.
+%   Register debugging tool: a register viewer; extended it to support newer FPGAs (2 FPGA families in total).
+%   Releases: about 3 (internal and early access program); trained both internal and external customers.
 \resumeItemListStart
-\resumeItem{Developed a new IDE for programming Microchip FPGAs on a team of 2--5 engineers}
-\resumeItem{Extended the open-source Theia IDE with custom logic and features using object-oriented TypeScript}
-\resumeItem{Identified issues with the Theia IDE and contributed fixes to the upstream open-source project}
-\resumeItem{Added AI features to the IDE, enabling another team to integrate their specialized coding assistant}
-\resumeItem{Fixed complex bugs in the IDE to improve reliability for users, and in CI pipelines to unblock team members}
-\resumeItem{Used Claude Code to accelerate development while making sure the team understood every change}
-\resumeItem{Enhanced the UI/UX using React and CSS based on Figma designs and customer feedback}
-\resumeItem{Added remote SSH support, allowing users to connect to remote servers and program attached hardware}
-\resumeItem{Completed and maintained a hardware register viewer with read/write support, extending it to newer FPGAs}
-\resumeItem{Upgraded dependencies and refactored large portions of the codebase to keep everything compatible}
-\resumeItem{Made the IDE's Clangd C/C++ extension more robust, giving users more accurate error highlighting}
-\resumeItem{Wrote automated E2E tests with Playwright to catch regressions and cut down on manual testing}
-\resumeItem{Picked up and finished a project to make log output from multi-processor projects more readable}
-\resumeItem{Used Git, Docker, Make, Python, Bash, and Jenkins as part of the team's Linux workflow}
-\resumeItem{Created a PowerShell workflow for local development on Windows, giving team members more OS flexibility}
-\resumeItem{Reviewed dozens of pull requests, catching bugs early and pushing for better design decisions}
-\resumeItem{Authored documentation and trained customers on the product for new releases}
-\resumeItem{Tracked issues in Jira and kept project plans and progress reports in Confluence}
+\resumeItem{Developed a new IDE in TypeScript and Python for programming FPGAs on a team of 2--5 engineers}
+\resumeItem{Built it on top of the open-source Eclipse Theia IDE, contributing bug fixes to the upstream project along the way}
+\resumeItem{Added native Claude Code support, so another team could integrate their AI coding assistant}
+\resumeItem{Upgraded Theia and other dependencies, refactoring the codebase to handle breaking changes}
+\resumeItem{Added remote SSH support, allowing users to program hardware on remote servers from their own computers}
+\resumeItem{Completed a debugging tool that lets users read and write peripheral registers in real time from the IDE}
+\resumeItem{Finished a feature that made multi-processor log output more readable by grouping it by processor}
+\resumeItem{Improved the React UI/UX by implementing new Figma designs and incorporating customer feedback}
+\resumeItem{Resolved bugs in the IDE to improve reliability for users, and in Jenkins CI pipelines to unblock teammates}
+\resumeItem{Fixed bugs with the Clangd C/C++ and GDB extensions for a better development and debugging experience}
+\resumeItem{Wrote dozens of end-to-end tests with Playwright to catch regressions and reduce the need for manual testing}
+\resumeItem{Ported the team's local Linux development workflow (Git, Docker, Make, Bash) to PowerShell, making it easier for everyone to troubleshoot Windows-only bugs}
+\resumeItem{Used AI tools like Claude Code to accelerate development while ensuring team members understood key changes}
+\resumeItem{Reviewed dozens of pull requests, catching bugs early and suggesting better design decisions}
+\resumeItem{Wrote documentation and trained customers on the product with each release}
+\resumeItem{Tracked issues in Jira and wrote project plans and progress reports in Confluence for management}
 \resumeItemListEnd
 
 % -----------Multiple Positions Heading-----------
