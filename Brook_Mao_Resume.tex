@@ -64,7 +64,7 @@
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{-2pt}}
+    {#1 \vspace{-1.5pt}}
   }
 }
 
@@ -97,7 +97,7 @@
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -172,16 +172,6 @@
 \resumeItem{Tracked issues in Jira and wrote project plans and progress reports in Confluence for management}
 \resumeItemListEnd
 
-% -----------Multiple Positions Heading-----------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
-
 \resumeSubHeadingListEnd
 
 
@@ -189,51 +179,32 @@
 \section{Projects}
 \resumeSubHeadingListStart
 \resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/YouTubeAutoComment}{YouTube Auto Comment}} $|$ \emph{TypeScript, Node.js, Express, PostgreSQL, GCP, Docker}}{}
+{\textbf{\href{https://github.com/BrookMaoDev/PathTracer}{Path Tracer}} $|$ \emph{C, OpenMP}}{}
 \resumeItemListStart
-\resumeItem{Built a web app that monitors selected YouTube channels and posts a comment as soon as a new video drops}
+\resumeItem{Built a path tracer in C that renders realistic lighting and caustics by averaging thousands of light paths per pixel}
+\resumeItem{Cut noise with importance and explicit light sampling, so 100 samples per pixel beat the naive version's 1,600}
+\resumeItem{Ended paths early with Russian roulette, skipping work on dim paths while keeping the image unbiased}
+\resumeItem{Parallelized rendering with OpenMP, then made idle threads sleep instead of spin for another 10\% speedup}
+\resumeItem{Added depth of field with shaped bokeh, spectral dispersion that splits light into rainbows, and GGX metals}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/ThreatTraceAI}{ThreatTrace AI}} $|$ \emph{Python, TensorFlow, Flask, JavaScript, Docker, GCP}}{}
+\resumeItemListStart
+\resumeItem{Built a CNN in TensorFlow with a team of 4 at Hack the Valley that detects malaria in cell images with 95.45\% accuracy, winning the Pulsar ML Challenge}
+\resumeItem{Trained it on 27,000+ cell images with random flip and rotation augmentation, documenting the process in Jupyter}
+\resumeItem{Served the model through a Flask REST API and a Bootstrap frontend, so anyone can test it on their own images}
+\resumeItem{Set up a CI/CD pipeline with GitHub Actions, automating Docker image builds and deployments to GCP}
+\resumeItem{Coordinated tasks and clarified roles so the team delivered a working prototype within 36 hours}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/YouTubeAutoComment}{YouTube Auto Comment}} $|$ \emph{TypeScript, Node.js, Express, PostgreSQL, Docker, GCP}}{}
+\resumeItemListStart
+\resumeItem{Built a web app that watches selected YouTube channels and posts a comment as soon as a new video drops}
 \resumeItem{Integrated Google OAuth 2.0 so the app can comment on behalf of users, with JWT cookies for sessions}
 \resumeItem{Designed a Postgres schema linking users, channels, and comments, using foreign keys to keep data consistent}
 \resumeItem{Deployed on Google Cloud Run with Docker, using Cloud Scheduler to poll YouTube for new uploads}
 \resumeItemListEnd
-\resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/ThreatTraceAI}{ThreatTrace AI}} $|$ \emph{Python, Flask, TensorFlow, JavaScript, GCP}}{}
-\resumeItemListStart
-\resumeItem{Collaborated in a team of 4 at Hack the Valley to develop a machine learning model that classifies cell images as healthy or malaria-infected with 95.45\% accuracy, winning the Pulsar ML Challenge}
-\resumeItem{Coordinated tasks and clarified roles so the team could deliver a working prototype within 36 hours}
-\resumeItem{Built the neural network using TensorFlow and trained it on a dataset of over 27,000 images, documenting the process in a Jupyter notebook}
-\resumeItem{Preprocessed the training data and user-uploaded images to ensure model compatibility}
-\resumeItem{Deployed the model via a web app using HTML, CSS, Bootstrap, and JavaScript to create a sleek frontend, and Python with Flask to develop a REST API backend, allowing users to try the model with their own images}
-\resumeItem{Set up a CI/CD pipeline with GitHub Actions, automating Docker image builds and deployments to GCP}
-\resumeItemListEnd
-\resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/MultiClock}{MultiClock}} $|$ \emph{JavaScript, MERN, Socket.IO, Tailwind CSS, NGINX, Docker, Linux, AWS, GitHub Actions}}{}
-\resumeItemListStart
-\resumeItem{Built a real-time multiplayer chess clock web app using React, Node.js, Express, and MongoDB}
-\resumeItem{Used WebSockets through Socket.IO to keep every player's clock in sync instantly}
-\resumeItem{Designed a responsive UI so the app works seamlessly on both desktop and mobile}
-\resumeItem{Deployed the app on AWS using a Linux VM, configuring NGINX as a reverse proxy with HTTPS encryption}
-\resumeItem{Automated Docker image builds and AWS deployments with a GitHub Actions CI/CD pipeline}
-\resumeItemListEnd
 \pagebreak
-\resumeProjectHeading
-{\textbf{\href{https://github.com/microsoft/vscode/issues?q=involves:BrookMaoDev}{VS Code Contributions}} $|$ \emph{TypeScript, CSS}}{}
-\resumeItemListStart
-\resumeItem{Contributed to Microsoft's open-source code editor, getting a small PR merged and helping improve its UI/UX}
-\resumeItemListEnd
-\resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/RobotLocalizer}{Robot Localizer}} $|$ \emph{C, LEGO EV3}}{}
-\resumeItemListStart
-\resumeItem{Co-developed a LEGO EV3 robot that figures out where it is on a known map, then heads to a destination}
-\resumeItem{Implemented probabilistic localization, updating beliefs over every position and heading after each scan and move}
-\resumeItem{Improved color sensor accuracy with white balancing and averaging, classifying colors by distance in HSV space}
-\resumeItemListEnd
-\resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/2DRayTracer}{2D Ray Tracer}} $|$ \emph{C}}{}
-\resumeItemListStart
-\resumeItem{Built a 2D forward ray tracer in C that follows millions of light rays as they bounce through a scene}
-\resumeItem{Implemented ray-object intersections plus reflection, refraction, and scattering, tinting rays by material}
-\resumeItemListEnd
 \resumeProjectHeading
 {\textbf{\href{https://github.com/BrookMaoDev/ConcurrentSystemMonitor}{Concurrent System Monitor}} $|$ \emph{C, Linux, Make}}{}
 \resumeItemListStart
@@ -241,16 +212,49 @@
 \resumeItem{Collected each metric in its own child process, piping results to the parent and handling signals to pause or quit}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/LinuxFileDescriptorTables}{Linux File Descriptor Tables}} $|$ \emph{C, Linux, Make}}{}
+{\textbf{\href{https://github.com/BrookMaoDev/RobotLocalizer}{Robot Localizer}} $|$ \emph{C, LEGO EV3}}{}
 \resumeItemListStart
-\resumeItem{Rebuilt Linux's file descriptor tables by walking the proc filesystem, mapping each PID's FDs to paths and inodes}
+\resumeItem{Co-developed a LEGO EV3 robot that figures out where it is on a known map, then drives to a destination}
+\resumeItem{Implemented probabilistic localization, updating beliefs over every position and heading after each scan and move}
+\resumeItem{Improved color sensor accuracy with white balancing and averaging, classifying colors by distance in HSV space}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/ETLPipeline}{Mars Weather Data Pipeline}} $|$ \emph{Go, Google Cloud Storage, Google BigQuery, Power BI}}{}
+{\textbf{\href{https://github.com/BrookMaoDev/RayTracer}{Ray Tracer}} $|$ \emph{C, POSIX Threads}}{}
 \resumeItemListStart
-\resumeItem{Developed an ETL data pipeline in Go that extracts Mars weather data from the NASA API, processes it, and loads it into Google Cloud Storage and BigQuery}
-\resumeItem{Integrated Power BI with the BigQuery data warehouse to visualize Mars weather data and generate reports}
-\resumeItem{Added a Go API endpoint that triggers the pipeline automatically}
+\resumeItem{Built a recursive ray tracer in C with Phong shading, reflections, soft shadows, and refraction through nested glass}
+\resumeItem{Wrote a bounding volume hierarchy (BVH) that renders a 6,785-object scene 40x faster than testing every object}
+\resumeItem{Parallelized rendering with a thread pool whose workers grab rows off a shared atomic counter, so no core sits idle}
+\resumeItem{Added antialiasing plus texture, normal, and alpha maps, so light shines through cutouts to cast patterns}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/MultiClock}{MultiClock}} $|$ \emph{JavaScript, MERN, Socket.IO, Tailwind CSS, NGINX, Docker, AWS}}{}
+\resumeItemListStart
+\resumeItem{Built a real-time multiplayer chess clock web app using React, Node.js, Express, and MongoDB}
+\resumeItem{Used WebSockets through Socket.IO to keep every player's clock in sync instantly}
+\resumeItem{Designed a responsive UI so the app works smoothly on both desktop and mobile}
+\resumeItem{Deployed the app on an AWS Linux VM, configuring NGINX as a reverse proxy with HTTPS}
+\resumeItem{Automated Docker image builds and AWS deployments with a GitHub Actions CI/CD pipeline}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/SoftwareDesignFinalProject}{Toronto Asian Art Museum Mobile App}} $|$ \emph{Java, Android Studio, Firebase}}{}
+\resumeItemListStart
+\resumeItem{Built an Android app in Java with Firebase Realtime Database for managing a museum's artifact collection}
+\resumeItem{Led a team of 6 as Scrum master, running meetings and sprint planning, and earned a 10/10 peer evaluation score}
+\resumeItem{Fixed bugs for 3 teammates so we could deliver every requirement within a 1-month deadline}
+\resumeItem{Built an interactive UI by extending AndroidX fragments into custom elements}
+\resumeItem{Applied object-oriented design patterns like Singleton and Adapter to keep the code maintainable}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/microsoft/vscode/issues?q=involves:BrookMaoDev}{VS Code Contributions}} $|$ \emph{TypeScript, CSS}}{}
+\resumeItemListStart
+\resumeItem{Got a PR merged into Microsoft's VS Code that clarifies a confusing setting, after reporting the issue myself}
+\resumeItem{Reported UI bugs and submitted a CSS fix for keyboard focus outlines being cut off on walkthrough buttons}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/ETLPipeline}{Mars Weather Data Pipeline}} $|$ \emph{Go, Google Cloud Storage, BigQuery, Power BI}}{}
+\resumeItemListStart
+\resumeItem{Built an ETL pipeline in Go that pulls Mars weather data from the NASA API, transforms it, and loads it into Google Cloud Storage and BigQuery}
+\resumeItem{Added a Go API endpoint that triggers the pipeline, and connected BigQuery to Power BI for weather reports}
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{\href{https://github.com/BrookMaoDev/Tetris}{Tetris}} $|$ \emph{MIPS Assembly}}{}
@@ -259,42 +263,44 @@
 \resumeItem{Implemented all 7 tetrominoes, collision detection, line clearing, scoring, high scores, and pause/game-over screens}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/SoftwareDesignFinalProject}{Toronto Asian Art Museum Mobile App}} $|$ \emph{Android Studio, Java, Firebase}}{}
-\resumeItemListStart
-\resumeItem{Developed an Android app using Java and Firebase Realtime Database for managing museum artifacts}
-\resumeItem{Led a team of 6 as Scrum master, running meetings and sprint planning, and earned a 10/10 peer evaluation score}
-\resumeItem{Fixed bugs for 3 teammates so we could deliver all requirements within a 1-month deadline}
-\resumeItem{Built an interactive UI by extending AndroidX fragments into custom elements}
-\resumeItem{Applied object-oriented design patterns like Singleton and Adapter to keep the code maintainable}
-\resumeItemListEnd
-\resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/Portfoliify}{Portfoliify}} $|$ \emph{PHP, MySQL, Apache, JavaScript, Azure}}{}
+{\textbf{\href{https://github.com/BrookMaoDev/Portfoliify}{Portfoliify}} $|$ \emph{PHP, MySQL, JavaScript, Apache, Docker, Azure}}{}
 \resumeItemListStart
 \resumeItem{Built a web app for creating and managing online profiles using PHP, MySQL, and JavaScript}
-\resumeItem{Designed a relational data model featuring 5 SQL tables to efficiently store user data}
+\resumeItem{Designed a relational data model of 5 SQL tables to store user and profile data}
 \resumeItem{Containerized the app with Docker and used GitHub Actions for CI/CD deployments to Azure}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{\href{https://github.com/BrookMaoDev/3DRenderingEngine}{3D Rendering Engine}} $|$ \emph{C++, Cppcheck, Make}}{}
+{\textbf{\href{https://github.com/BrookMaoDev/2DRayTracer}{2D Ray Tracer}} $|$ \emph{C}}{}
 \resumeItemListStart
-\resumeItem{Built an object-oriented graphics program in C++ to render 3D shapes like cubes and pyramids}
-\resumeItem{Added zoom, pan, and rotation features using linear algebra}
-\resumeItem{Followed software design principles so the code stays easy to maintain and extend}
-\resumeItem{Streamlined builds with Makefiles and ran static code analysis with Cppcheck}
+\resumeItem{Built a 2D forward ray tracer in C that follows millions of light rays as they bounce through a scene}
+\resumeItem{Implemented ray-object intersections plus reflection, refraction, and scattering, tinting rays by material}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/LinuxFileDescriptorTables}{Linux File Descriptor Tables}} $|$ \emph{C, Linux, Make}}{}
+\resumeItemListStart
+\resumeItem{Rebuilt Linux's file descriptor tables by walking the proc filesystem, mapping each PID's FDs to paths and inodes}
+\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{\href{https://github.com/BrookMaoDev/3DRenderingEngine}{3D Rendering Engine}} $|$ \emph{C++, Make, Cppcheck}}{}
+\resumeItemListStart
+\resumeItem{Built an object-oriented graphics program in C++ that renders 3D shapes like cubes and pyramids}
+\resumeItem{Added zoom, pan, and rotation using linear algebra}
+\resumeItem{Kept the code easy to extend with clean class design, Makefile builds, and static analysis through Cppcheck}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 
-
-%
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
 	\small{\item{
-		      \textbf{Languages}{: JavaScript, TypeScript, Python, C/C++, Java, SQL, Go, PHP, Bash, PowerShell, MIPS Assembly} \\
-		      \textbf{Frameworks}{: React, Node.js, Express, Socket.IO, Flask, JUnit, Jest, Playwright, Bootstrap, Tailwind CSS} \\
-		      \textbf{Developer Tools}{: Git, Docker, Make, GitHub Actions, Jenkins, AWS, GCP, Azure, NGINX, Firebase, MongoDB, Linux} \\
-		      \textbf{Libraries}{: pandas, NumPy, Matplotlib, TensorFlow}
+		      \textbf{Languages}{: TypeScript, JavaScript, Python, C/C++, Java, Go, SQL, PHP, Bash, PowerShell, MIPS Assembly} \\
+		      \textbf{Frameworks}{: React, Node.js, Express, Electron, Theia, Socket.IO, Flask, Tailwind CSS, Bootstrap, Android} \\
+		      \textbf{Libraries}{: TensorFlow, NumPy, pandas, Matplotlib, OpenMP, POSIX Threads} \\
+		      \textbf{Testing}{: Playwright, Jest, JUnit} \\
+		      \textbf{Databases}{: PostgreSQL, MySQL, MongoDB, BigQuery, Firebase} \\
+		      \textbf{Cloud \& DevOps}{: AWS, GCP, Azure, Docker, GitHub Actions, Jenkins, NGINX, Linux} \\
+		      \textbf{Tools}{: Git, Make, Jira, Confluence, Figma, Power BI, Claude Code}
 	      }}
 \end{itemize}
 
