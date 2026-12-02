@@ -15,3 +15,15 @@
 
 <!-- Location: in Canada, keep "Toronto, ON", and write "Canadian Citizen in Toronto, ON" only when a posting requires citizenship.
      Outside Canada, leave the location out. -->
+
+## Education
+
+<!-- Software Engineering Specialist stream. Dean's List 2024 and 2025.
+     Renewable entrance scholarship ($3,000/year).
+     Graduation: Apr 2028 with no more internships. Each 4-month term of internship pushes it back one term
+     (8 months: Dec 2028, 12 months: Apr 2029). Use the date that matches the posting's length.
+     Coursework: leave out by default, since most courses already show up as projects below. Add it only when
+     a posting asks for coursework that no project or job here shows, as one full line of relevant courses
+     from the transcript. -->
+
+- Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 [Apr 2028]{.date}
