@@ -6,12 +6,10 @@
        More resources: https://www.headlessheadhunter.org/how-to-get-a-job
      Notes in comments are for tailoring to a posting. -->
 
-::: header
 # Brook Mao
 
 647-964-6882 | [brook.mao@mail.utoronto.ca](mailto:brook.mao@mail.utoronto.ca) | Toronto, ON\
 [linkedin.com/in/brook-mao](https://www.linkedin.com/in/brook-mao) | [github.com/BrookMaoDev](https://github.com/BrookMaoDev)
-:::
 
 <!-- Location: in Canada, keep "Toronto, ON", and write "Canadian Citizen in Toronto, ON" only when a posting requires citizenship.
      Outside Canada, leave the location out. -->
@@ -26,11 +24,11 @@
      a posting asks for coursework that no project or job here shows, as one full line of relevant courses
      from the transcript. -->
 
-- Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 [Apr 2028]{.date}
+- Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 <span class="date">Apr 2028</span>
 
 ## Experience
 
-*Software Engineer Intern at Microchip Technology, Toronto, ON* [May 2025 to Aug 2026]{.date}
+*Software Engineer Intern at Microchip Technology, Toronto, ON* <span class="date">May 2025 to Aug 2026</span>
 
 <!-- Title: small wording changes are fine (e.g. Software Developer Intern), but keep the level and the kind of work.
      The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips". -->
