@@ -27,3 +27,12 @@
      from the transcript. -->
 
 - Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 [Apr 2028]{.date}
+
+## Experience
+
+*Software Engineer Intern at Microchip Technology, Toronto, ON* [May 2025 to Aug 2026]{.date}
+
+<!-- Title: small wording changes are fine (e.g. Software Developer Intern), but keep the level and the kind of work.
+     The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips". -->
+
+- Developed a new IDE in TypeScript and Python that customers use to program chips, on a team of 2 to 5 engineers
