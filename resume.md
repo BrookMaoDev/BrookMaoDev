@@ -31,6 +31,17 @@
 *Software Engineer Intern at Microchip Technology, Toronto, ON* <span class="date">May 2025 to Aug 2026</span>
 
 <!-- Title: small wording changes are fine (e.g. Software Developer Intern), but keep the level and the kind of work.
-     The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips". -->
+     The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips".
+     Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia).
+     "On a small Agile team" can go if a line is needed elsewhere. -->
 
-- Developed a new IDE in TypeScript and Python that customers use to program chips, on a team of 2 to 5 engineers
+- Developed a new IDE in TypeScript and Python that customers use to program chips, on a small Agile team
+- Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
+- Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma designs in HTML, CSS, and React
+- Integrated Claude Code natively into the IDE, so the AI team could add their coding assistant
+  <!-- The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
+       Native support came with the Eclipse Theia upgrade (v1.65 and later). -->
+- Participated in code reviews, incorporating feedback from teammates while catching bugs and suggesting design improvements in their code
+- Resolved bugs in the IDE, including its clangd C/C++ and GDB extensions, to make it more reliable for customers, and in Jenkins CI/CD pipelines to unblock teammates
+  <!-- The same Jenkins pipelines build the installers that ship to customers.
+       The clangd C/C++ and GDB part only matters for C/C++, embedded, or developer tools roles. Cut it otherwise. -->
