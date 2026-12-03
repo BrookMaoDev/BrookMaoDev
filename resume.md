@@ -33,15 +33,43 @@
 <!-- Title: small wording changes are fine (e.g. Software Developer Intern), but keep the level and the kind of work.
      The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips".
      Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia).
-     "On a small Agile team" can go if a line is needed elsewhere. -->
+     Drop "as part of a small Agile team" if the posting doesn't mention Agile and the line is needed. -->
 
-- Developed a new IDE in TypeScript and Python that customers use to program chips, on a small Agile team
-- Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
-- Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma designs in HTML, CSS, and React
-- Integrated Claude Code natively into the IDE, so the AI team could add their coding assistant
+- Developed a new IDE in TypeScript and Python that customers use to program chips as part of a small Agile team
+- Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma mockups in HTML, CSS, and React
+- Integrated Claude Code natively into the IDE so the AI team could add their coding assistant
   <!-- The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
        Native support came with the Eclipse Theia upgrade (v1.65 and later). -->
-- Participated in code reviews, incorporating feedback from teammates while catching bugs and suggesting design improvements in their code
-- Resolved bugs in the IDE, including its clangd C/C++ and GDB extensions, to make it more reliable for customers, and in Jenkins CI/CD pipelines to unblock teammates
+- Participated in code reviews, incorporating teammates' feedback into my pull requests while also catching bugs and suggesting design improvements in theirs
+- Used AI tools like Claude Code to speed up development, while making sure teammates understood the key changes
+- Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
+- Resolved IDE bugs to improve reliability for customers and Jenkins CI/CD pipeline issues to unblock teammates
   <!-- The same Jenkins pipelines build the installers that ship to customers.
-       The clangd C/C++ and GDB part only matters for C/C++, embedded, or developer tools roles. Cut it otherwise. -->
+       For C/C++, embedded, or developer tools roles: "Resolved IDE bugs, including in the clangd C/C++ and GDB extensions,
+       to improve reliability for customers and Jenkins CI/CD pipeline issues to unblock teammates" -->
+- Wrote automated end-to-end tests with Playwright to catch regressions and cut manual testing
+- Wrote documentation and trained customers on new features with each release
+  <!-- Trained both customers and field application engineers (FAEs, who support customers directly).
+       About 3 releases (internal and the early access program). -->
+- Answered other teams' questions about the IDE and helped with their feature requests
+  <!-- For about half the internship the team was just me in Toronto and one engineer in Armenia. Other teams came to me
+       for general IDE questions; the Armenia engineer handled questions about one specific feature. -->
+- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE is built on
+  <!-- Building on Theia is object-oriented programming with dependency injection (InversifyJS): extend one of Theia's
+       base classes, override what's needed, then bind it so requests for the abstract class get our implementation.
+       Use "object-oriented" or "dependency injection" here if a posting asks for them.
+       Upstream: 1 merged PR (eclipse-theia/theia#16439, fixing the missing exit confirmation on Windows) plus bug reports
+       (#16436, #17894). -->
+- Upgraded Theia and other dependencies to pick up new features and bug fixes, refactoring the codebase to handle breaking changes
+  <!-- Theia upgrades: v1.63 to v1.64, then later to v1.68/1.69 (which brought in native Claude Code). -->
+- Added remote SSH support so customers could program hardware on remote servers from their own computers
+  <!-- Servers can be Windows or Linux. Theia's remote SSH copies the IDE backend to the server. Getting it working
+       meant finding the CLI the IDE calls there, setting environment variables, and similar fixes. -->
+- Completed a debugging tool that lets customers read and write hardware registers in real time
+  <!-- Picked up from another engineer and finished it. A peripheral register viewer; I also extended it
+       to support newer FPGAs (2 FPGA families in total).
+       For embedded roles, say "peripheral registers". -->
+- Finished a feature that groups log output by processor so it's easier to read
+  <!-- Picked up from another engineer and finished it. For chips with multiple processors. -->
+- Tracked tasks in Jira, hosted code and pull requests in Bitbucket, and wrote project plans and progress reports in Confluence for management
+  <!-- Mainly for postings that ask for Atlassian tools. Keep it near the bottom, and drop any tool the posting doesn't mention. -->
