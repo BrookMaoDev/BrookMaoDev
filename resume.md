@@ -47,29 +47,64 @@
   <!-- The same Jenkins pipelines build the installers that ship to customers.
        For C/C++, embedded, or developer tools roles: "Resolved IDE bugs, including in the clangd C/C++ and GDB extensions,
        to improve reliability for customers and Jenkins CI/CD pipeline issues to unblock teammates" -->
-- Wrote automated end-to-end tests with Playwright to catch regressions and cut manual testing
-- Wrote documentation and trained customers on new features with each release
-  <!-- Trained both customers and field application engineers (FAEs, who support customers directly).
-       About 3 releases (internal and the early access program). -->
-- Answered other teams' questions about the IDE and helped with their feature requests
-  <!-- For about half the internship the team was just me in Toronto and one engineer in Armenia. Other teams came to me
-       for general IDE questions; the Armenia engineer handled questions about one specific feature. -->
-- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE is built on
-  <!-- Building on Theia is object-oriented programming with dependency injection (InversifyJS): extend one of Theia's
-       base classes, override what's needed, then bind it so requests for the abstract class get our implementation.
-       Use "object-oriented" or "dependency injection" here if a posting asks for them.
-       Upstream: 1 merged PR (eclipse-theia/theia#16439, fixing the missing exit confirmation on Windows) plus bug reports
-       (#16436, #17894). -->
-- Upgraded Theia and other dependencies to pick up new features and bug fixes, refactoring the codebase to handle breaking changes
-  <!-- Theia upgrades: v1.63 to v1.64, then later to v1.68/1.69 (which brought in native Claude Code). -->
-- Added remote SSH support so customers could program hardware on remote servers from their own computers
-  <!-- Servers can be Windows or Linux. Theia's remote SSH copies the IDE backend to the server. Getting it working
-       meant finding the CLI the IDE calls there, setting environment variables, and similar fixes. -->
-- Completed a debugging tool that lets customers read and write hardware registers in real time
-  <!-- Picked up from another engineer and finished it. A peripheral register viewer; I also extended it
-       to support newer FPGAs (2 FPGA families in total).
-       For embedded roles, say "peripheral registers". -->
-- Finished a feature that groups log output by processor so it's easier to read
-  <!-- Picked up from another engineer and finished it. For chips with multiple processors. -->
-- Tracked tasks in Jira, hosted code and pull requests in Bitbucket, and wrote project plans and progress reports in Confluence for management
-  <!-- Mainly for postings that ask for Atlassian tools. Keep it near the bottom, and drop any tool the posting doesn't mention. -->
+- Wrote end-to-end tests with Playwright so developers spent less time on manual testing
+  <!-- For QA or testing postings: "automated" and "regression testing" both apply. -->
+
+<!-- More Microchip bullets, for postings that call for them:
+
+     - Wrote documentation and trained customers on new features with each release
+       (Trained both customers and field application engineers (FAEs, who support customers directly).
+       About 3 releases (internal and the early access program).)
+
+     - Answered other teams' questions about the IDE and helped with their feature requests
+       (For about half the internship the team was just me in Toronto and one engineer in Armenia. Other teams came
+       to me for general IDE questions; the Armenia engineer handled questions about one specific feature.)
+
+     - Contributed bug fixes to Eclipse Theia, the open-source framework the IDE is built on
+       (Building on Theia is object-oriented programming with dependency injection (InversifyJS): extend one of
+       Theia's base classes, override what's needed, then bind it so requests for the abstract class get our
+       implementation. Use "object-oriented" or "dependency injection" here if a posting asks for them.
+       Upstream: 1 merged PR (eclipse-theia/theia#16439, fixing the missing exit confirmation on Windows) plus bug
+       reports (#16436, #17894).)
+
+     - Upgraded Theia and other dependencies to pick up new features and bug fixes, refactoring the codebase to handle breaking changes
+       (Theia upgrades: v1.63 to v1.64, then later to v1.68/1.69, which brought in native Claude Code.)
+
+     - Added remote SSH support so customers could program hardware on remote servers from their own computers
+       (Servers can be Windows or Linux. Theia's remote SSH copies the IDE backend to the server. Getting it working
+       meant finding the CLI the IDE calls there, setting environment variables, and similar fixes.)
+
+     - Completed a debugging tool that lets customers read and write hardware registers in real time
+       (Picked up from another engineer and finished it. A peripheral register viewer; I also extended it to support
+       newer FPGAs, 2 FPGA families in total. For embedded roles, say "peripheral registers".)
+
+     - Finished a feature that groups log output by processor so it's easier to read
+       (Picked up from another engineer and finished it. For chips with multiple processors.)
+
+     - Tracked tasks in Jira, hosted code and pull requests in Bitbucket, and wrote project plans and progress reports in Confluence for management
+       (For postings that ask for Atlassian tools. Keep it last, and drop any tool the posting doesn't mention.) -->
+
+## Projects
+
+<!-- Cloud: bullets use the names postings use most (AWS, GCP, Azure). Services, if a posting names them:
+     ThreatTrace AI and YouTube Auto Comment ran on Google Cloud Run, and YouTube Auto Comment also used
+     Cloud Scheduler for cron jobs. MultiClock ran on an AWS EC2 Linux VM. Portfoliify ran on Azure (probably Container Apps). -->
+
+*[ThreatTrace AI](https://github.com/BrookMaoDev/ThreatTraceAI)*
+
+<!-- Training is documented in Jupyter, with data augmentation (random flips and rotations).
+     For ML, AI, deep learning, or computer vision postings, say "convolutional neural network" instead of "machine learning model".
+     Add HTML, CSS, or Bootstrap to the web app part if a posting asks for them. -->
+
+- Built a machine learning model in Python and TensorFlow that spots malaria in cell images
+- Deployed the model as a web app using JavaScript and a Flask REST API so anyone could test it on their own images
+- Set up a GitHub Actions CI/CD pipeline that builds Docker images and deploys them to GCP
+
+*[YouTube Auto Comment](https://github.com/BrookMaoDev/YouTubeAutoComment)*
+
+<!-- Same deployment as ThreatTrace AI. Reuse its CI/CD bullet here only if ThreatTrace AI isn't on the resume.
+     Users sign in with Google OAuth 2.0 so the app can comment for them; sessions use JWT cookies.
+     For postings that ask for authentication or OAuth: "Added Google sign-in with OAuth 2.0 so the app could
+     comment on users' behalf, keeping sessions in JWT cookies" -->
+
+- Built a web app with TypeScript, Node.js, an Express REST API, and PostgreSQL that comments on new videos from chosen YouTube channels as soon as they go up
