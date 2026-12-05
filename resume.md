@@ -6,6 +6,7 @@
        More resources: https://www.headlessheadhunter.org/how-to-get-a-job
      Notes in comments are for tailoring to a posting.
      Bullet syntax in comments: [x] is optional, {x | y} means pick one, and [- ...] is a whole optional bullet.
+     These are examples, not limits. Any keyword or bullet can be added, dropped, or reworded to fit a posting, as long as it stays true.
      The visible bullet is the default version. When picking from {x | y}, pick what best matches the posting's keywords.
      Cut words the posting doesn't ask for unless they're still worth keeping and don't feel like clutter to the recruiter (who may not be technical).
      An optional keyword in parentheses, like (NoSQL), only needs to appear once on the whole resume. -->
@@ -33,7 +34,7 @@
 
 ## Experience
 
-*Software Engineer Intern at Microchip Technology, Toronto, ON* <span class="date">May 2025 to Aug 2026</span>
+_Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="date">May 2025 to Aug 2026</span>
 
 <!-- {Software Engineer | Software Developer} Intern at Microchip Technology, Toronto, ON
      Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia). -->
@@ -73,14 +74,14 @@
      [- Completed a debugging tool that lets customers read and write {hardware | peripheral} registers in real time]
        (Picked up from another engineer and finished support for the first FPGA family, then added a second family later.)
 
-     [- Finished a feature that groups log output by processor so it's easier to read]
+     [- Finished a feature that groups the chip's {serial | UART} output by processor so it's easier to read]
        (Picked up from another engineer and finished it. For chips with multiple processors.)
 
      [- Tracked tasks in Jira[, hosted code and pull requests in Bitbucket], and wrote project plans and progress reports in Confluence for management] -->
 
 ## Projects
 
-*Sidequest*
+_Sidequest_
 
 <!-- github.com/UTSCC09/cscc09f26-project-group-24 (private)
      I also did the PWA support, rate limiting on sign-in, and integration tests. -->
@@ -94,7 +95,7 @@
 
 <!-- [- Used OAuth [and JWTs] to let users sign up and sign in with Google so they could skip creating a separate account] -->
 
-*ThreatTrace AI*
+_ThreatTrace AI_
 
 <!-- github.com/BrookMaoDev/ThreatTraceAI
      Training is documented in Jupyter, with data augmentation (random flips and rotations). -->
@@ -106,7 +107,7 @@
 - Set up a CI/CD pipeline with GitHub Actions that automatically builds Docker images on every push so each update was ready to deploy to GCP
   <!-- Set up a CI/CD pipeline with GitHub Actions that automatically builds Docker images on every push so each update was ready to deploy to {GCP | Google Cloud Run} -->
 
-*YouTube Auto Comment*
+_YouTube Auto Comment_
 
 <!-- github.com/BrookMaoDev/YouTubeAutoComment -->
 
@@ -116,7 +117,7 @@
 <!-- [- Used OAuth [and JWTs] to let users sign up and sign in with Google so the app could comment on their behalf]
      [- Deployed the app on {GCP | Google Cloud Run}[, with Cloud Scheduler checking for new videos on a timer,] so anyone could use it online] -->
 
-*MultiClock*
+_MultiClock_
 
 <!-- github.com/BrookMaoDev/MultiClock -->
 
@@ -127,7 +128,7 @@
 
 <!-- [- Designed a responsive UI with Tailwind CSS so the app works on both desktop and mobile] -->
 
-*Stock Social Network*
+_Stock Social Network_
 
 <!-- github.com/BrookMaoDev/StockSocialNetwork (private) -->
 
@@ -136,7 +137,7 @@
 
 <!-- [- Designed the {database | relational} schema from an ER diagram, normalizing tables to keep data consistent] -->
 
-*Toronto Asian Art Museum Mobile App*
+_Toronto Asian Art Museum Mobile App_
 
 <!-- github.com/BrookMaoDev/SoftwareDesignFinalProject (private)
      The app follows Model-View-Presenter. -->
@@ -144,19 +145,18 @@
 - Built an Android app with Java and Firebase for managing a museum's artifact collection
   <!-- Built an Android app with Java and Firebase [Realtime Database] for managing a museum's artifact collection -->
 - Led a team of 6 as Scrum Master by running meetings and sprint planning, earning a 10/10 peer evaluation score
-- Used object-oriented design patterns to keep the code maintainable
-  <!-- Used object-oriented design patterns [like Singleton and Adapter] to keep the code maintainable -->
 - Fixed bugs for teammates so the team delivered every requirement on time
 
-<!-- [- Wrote unit tests with JUnit and Mockito for the login screen] -->
+<!-- [- Used object-oriented design patterns [like Singleton and Adapter] to keep the code maintainable]
+     [- Wrote unit tests with JUnit and Mockito for the login screen] -->
 
-*VS Code Contributions*
+_VS Code Contributions_
 
 <!-- github.com/microsoft/vscode/issues?q=involves:BrookMaoDev -->
 
 - Reported UI issues in Microsoft's open-source VS Code repository and contributed fixes in TypeScript and CSS to improve the user experience
 
-*Mars Weather Data Pipeline*
+_Mars Weather Data Pipeline_
 
 <!-- github.com/BrookMaoDev/ETLPipeline -->
 
@@ -164,7 +164,7 @@
   <!-- Built {a data | an ETL} pipeline in Go that loads Mars weather data from NASA's API into {Google Cloud Storage and BigQuery | GCP} so Power BI could use it to create weather reports -->
 - Added an API endpoint that runs the pipeline on demand to keep the data fresh
 
-*Portfoliify*
+_Portfoliify_
 
 <!-- github.com/BrookMaoDev/Portfoliify -->
 
@@ -173,13 +173,13 @@
 - Deployed the app in Docker containers on Azure so anyone could use it online
   <!-- Deployed the app [through a GitHub Actions CI/CD pipeline ]in Docker containers on {Azure | Azure Container Apps} so anyone could use it online -->
 
-*Data Analysis with Python Certification (freeCodeCamp)*
+_Data Analysis with Python Certification (freeCodeCamp)_
 
 <!-- freecodecamp.org/certification/brookmaodev/data-analysis-with-python-v7 (the certificate page, which links to my solutions for the 5 projects) -->
 
 - Analyzed and visualized real datasets using pandas, NumPy, SciPy, Matplotlib, and seaborn
 
-*Path Tracer*
+_Path Tracer_
 
 <!-- github.com/BrookMaoDev/PathTracer (private) -->
 
@@ -189,7 +189,7 @@
 <!-- [- Reduced image noise with importance sampling and explicit light sampling, so images came out clean with far fewer samples]
      [- Added depth of field, {metal materials | complex BRDFs like GGX}, and dispersion that splits light into rainbows] -->
 
-*Ray Tracer*
+_Ray Tracer_
 
 <!-- github.com/BrookMaoDev/RayTracer (private)
      Also has reflections, soft shadows, refraction through glass, Phong shading, antialiasing, and texture, normal, and alpha maps. -->
@@ -201,14 +201,14 @@
 
 <!-- [- Parallelized rendering with a POSIX thread pool whose workers take rows from a shared atomic counter, so no core sits idle] -->
 
-*Concurrent System Monitor*
+_Concurrent System Monitor_
 
 <!-- github.com/BrookMaoDev/ConcurrentSystemMonitor (private) -->
 
 - Built a Linux command-line tool in C that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process
   <!-- Built a Linux command-line tool {in C | with C and Make} that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process -->
 
-*3D Rendering Engine*
+_3D Rendering Engine_
 
 <!-- github.com/BrookMaoDev/3DRenderingEngine. Built with Make. -->
 
@@ -221,7 +221,7 @@
      [- Used GDB for debugging, Valgrind to find memory leaks, Callgrind and KCachegrind for profiling, and Cppcheck for static analysis]
      Keep only the tools the posting asks for. This fits the C projects too, minus Cppcheck. -->
 
-*Robot Localizer*
+_Robot Localizer_
 
 <!-- github.com/BrookMaoDev/RobotLocalizer (private) -->
 
@@ -230,21 +230,21 @@
 
 <!-- [- Improved the color sensor's accuracy with white balancing and averaging] -->
 
-*Robot Soccer*
+_Robot Soccer_
 
 <!-- github.com/LoveIiei/RobotSoccer (private) -->
 
 - Built and programmed a LEGO EV3 robot in C to play soccer
   <!-- Built and programmed a [LEGO EV3] robot in C [on a team of 3 ]to play soccer[ using a finite state machine] -->
 
-*MazeWorld*
+_MazeWorld_
 
 <!-- github.com/BrookMaoDev/MazeWorld (private). Team of 3. -->
 
 - Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze
   <!-- Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze[ from its lidar scans] -->
 
-*Tetris*
+_Tetris_
 
 <!-- github.com/BrookMaoDev/Tetris (private). Made with a partner. -->
 
@@ -253,6 +253,7 @@
 
 ## Interests
 
-<!-- Keep it unless space is tight. It matters most for quant firms, gaming or chess companies, and startups. -->
+<!-- Keep it unless space is tight. It matters most for quant firms and gaming or chess companies. -->
 
-- Chess: National Master (CFC and USCF), FIDE 2269, CFC 2472, and USCF 2337, two-time Canadian University Chess Championship winner with the University of Toronto team
+- Chess: National Master (Canada and US), FIDE 2269, CFC 2472, USCF 2337, two-time Canadian University Chess Champion with the University of Toronto team
+  <!-- Chess: National Master (Canada and US)[, FIDE 2269, CFC 2472, USCF 2337], two-time Canadian University Chess Champion with the University of Toronto team -->
