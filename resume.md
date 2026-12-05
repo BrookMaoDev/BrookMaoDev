@@ -36,18 +36,17 @@
 *Software Engineer Intern at Microchip Technology, Toronto, ON* <span class="date">May 2025 to Aug 2026</span>
 
 <!-- {Software Engineer | Software Developer} Intern at Microchip Technology, Toronto, ON
-     The IDE is an Electron desktop app.
      Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia). -->
 
 - Developed a new IDE in TypeScript and Python that customers use to program chips as part of a small Agile team
-  <!-- Developed a new IDE in TypeScript and Python that customers use to program {chips | FPGAs} [as part of a small Agile team] -->
+  <!-- Developed a new [Electron ]IDE in TypeScript and Python that customers use to program {chips | FPGAs} [as part of a small Agile team] -->
 - Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma mockups in HTML, CSS, and React
 - Integrated Claude Code natively into the IDE so the AI team could add their coding assistant
   <!-- The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
        Native support came with the Eclipse Theia upgrade (v1.65 and later). -->
 - Contributed bug fixes to Eclipse Theia, the open-source framework the IDE extends using object-oriented programming
   <!-- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE {is built on | extends using object-oriented programming [and dependency injection]}
-       Upstream: 1 merged PR fixing the missing exit confirmation on Windows, plus 2 bug reports. -->
+       github.com/eclipse-theia/theia/issues?q=involves:BrookMaoDev -->
 - Participated in code reviews, incorporating teammates' feedback into my pull requests while also catching bugs and suggesting design improvements in theirs
 - Used AI tools like Claude Code to speed up development, while making sure teammates understood the key changes
   <!-- Used [generative ]AI tools like Claude Code to speed up development, while making sure teammates understood the key changes -->
@@ -135,11 +134,11 @@
 - Built a command-line app with C++ and PostgreSQL that simulates a stock brokerage
   <!-- Built a command-line app with C++ and PostgreSQL [(relational database)] that simulates a stock brokerage -->
 
-<!-- [- Designed the database schema from an ER diagram, normalizing tables to keep data consistent] -->
+<!-- [- Designed the {database | relational} schema from an ER diagram, normalizing tables to keep data consistent] -->
 
 *Toronto Asian Art Museum Mobile App*
 
-<!-- github.com/BrookMaoDev/SoftwareDesignFinalProject
+<!-- github.com/BrookMaoDev/SoftwareDesignFinalProject (private)
      The app follows Model-View-Presenter. -->
 
 - Built an Android app with Java and Firebase for managing a museum's artifact collection
@@ -170,7 +169,7 @@
 <!-- github.com/BrookMaoDev/Portfoliify -->
 
 - Built an online profile maker using PHP, Apache, MySQL, and JavaScript
-  <!-- Built an online profile maker using {PHP, Apache, MySQL [(relational database)], [HTML, CSS, ]and JavaScript | the LAMP stack and JavaScript} -->
+  <!-- Built an online profile maker using {PHP, Apache, MySQL [(relational database)], [HTML, CSS, ]and JavaScript | the LAMP stack, [HTML, CSS, ]and JavaScript} -->
 - Deployed the app in Docker containers on Azure so anyone could use it online
   <!-- Deployed the app [through a GitHub Actions CI/CD pipeline ]in Docker containers on {Azure | Azure Container Apps} so anyone could use it online -->
 
@@ -182,7 +181,7 @@
 
 *Path Tracer*
 
-<!-- github.com/BrookMaoDev/PathTracer -->
+<!-- github.com/BrookMaoDev/PathTracer (private) -->
 
 - Built a path tracer in C that renders photorealistic images by simulating how light bounces
   <!-- Built a [multithreaded ]path tracer in C [with OpenMP ]that renders photorealistic images by simulating {how light bounces | light} -->
@@ -192,7 +191,7 @@
 
 *Ray Tracer*
 
-<!-- github.com/BrookMaoDev/RayTracer
+<!-- github.com/BrookMaoDev/RayTracer (private)
      Also has reflections, soft shadows, refraction through glass, Phong shading, antialiasing, and texture, normal, and alpha maps. -->
 
 - Built a multithreaded ray tracer in C that renders 3D scenes with realistic lighting
@@ -204,7 +203,7 @@
 
 *Concurrent System Monitor*
 
-<!-- github.com/BrookMaoDev/ConcurrentSystemMonitor -->
+<!-- github.com/BrookMaoDev/ConcurrentSystemMonitor (private) -->
 
 - Built a Linux command-line tool in C that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process
   <!-- Built a Linux command-line tool {in C | with C and Make} that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process -->
@@ -224,7 +223,7 @@
 
 *Robot Localizer*
 
-<!-- github.com/BrookMaoDev/RobotLocalizer -->
+<!-- github.com/BrookMaoDev/RobotLocalizer (private) -->
 
 - Built and programmed a LEGO EV3 robot in C that figures out where it is on a map and drives to a destination
   <!-- Built and programmed a [LEGO EV3] robot in C [on a team of 3] that figures out where it is on a map [using {probabilistic | Bayesian | Markov} localization] and drives to a destination -->
@@ -233,27 +232,27 @@
 
 *Robot Soccer*
 
-<!-- github.com/LoveIiei/RobotSoccer -->
+<!-- github.com/LoveIiei/RobotSoccer (private) -->
 
 - Built and programmed a LEGO EV3 robot in C to play soccer
   <!-- Built and programmed a [LEGO EV3] robot in C [on a team of 3 ]to play soccer[ using a finite state machine] -->
 
 *MazeWorld*
 
-<!-- github.com/BrookMaoDev/MazeWorld. Team of 2. -->
+<!-- github.com/BrookMaoDev/MazeWorld (private). Team of 3. -->
 
 - Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze
   <!-- Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze[ from its lidar scans] -->
 
 *Tetris*
 
-<!-- github.com/BrookMaoDev/Tetris. Made with a partner. -->
+<!-- github.com/BrookMaoDev/Tetris (private). Made with a partner. -->
 
 - Built Tetris in MIPS assembly
   <!-- Built Tetris in [MIPS ]assembly[, using memory-mapped I/O to draw on a bitmap display and read the keyboard] -->
 
 ## Interests
 
-<!-- Optional. Use it for quant firms, gaming or chess companies, startups, or when there's spare room. -->
+<!-- Keep it unless space is tight. It matters most for quant firms, gaming or chess companies, and startups. -->
 
-- Chess: National Master (CFC and USCF), FIDE 2269 and CFC 2472, two-time Canadian University Chess Championship winner with the University of Toronto team
+- Chess: National Master (CFC and USCF), FIDE 2269, CFC 2472, and USCF 2337, two-time Canadian University Chess Championship winner with the University of Toronto team
