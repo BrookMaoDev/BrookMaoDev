@@ -4,107 +4,256 @@
        Template: https://static1.squarespace.com/static/655d4d0eee15a6053d4345f2/t/686b06d494debb4dd724bea5/1751844564585/Resume+Template.pdf
        Qualifications by job title: https://docs.google.com/spreadsheets/d/e/2PACX-1vRg7oze-BnheKtSvQH2ApktuRYyWaXOuvE9hgke4puccxX4Gs5I9-xAfxaKgRoYxYh6W1DlyqSA9e2c/pub?output=csv&gid=0
        More resources: https://www.headlessheadhunter.org/how-to-get-a-job
-     Notes in comments are for tailoring to a posting. -->
+     Notes in comments are for tailoring to a posting.
+     Bullet syntax in comments: [x] is optional, {x | y} means pick one, and [- ...] is a whole optional bullet.
+     The visible bullet is the default version. When picking from {x | y}, pick what best matches the posting's keywords.
+     Cut words the posting doesn't ask for unless they're still worth keeping and don't feel like clutter to the recruiter (who may not be technical).
+     An optional keyword in parentheses, like (NoSQL), only needs to appear once on the whole resume. -->
 
 # Brook Mao
 
 647-964-6882 | [brook.mao@mail.utoronto.ca](mailto:brook.mao@mail.utoronto.ca) | Toronto, ON\
 [linkedin.com/in/brook-mao](https://www.linkedin.com/in/brook-mao) | [github.com/BrookMaoDev](https://github.com/BrookMaoDev)
 
-<!-- Location: in Canada, keep "Toronto, ON", and write "Canadian Citizen in Toronto, ON" only when a posting requires citizenship.
-     Outside Canada, leave the location out. -->
+<!-- [Canadian Citizen in ]Toronto, ON
+     Add "Canadian Citizen in" only when a posting requires citizenship. Outside Canada, leave the location out. -->
 
 ## Education
 
 <!-- Software Engineering Specialist stream. Dean's List 2024 and 2025.
      Renewable entrance scholarship ($3,000/year).
-     Graduation: Apr 2028 with no more internships. Each 4-month term of internship pushes it back one term
-     (8 months: Dec 2028, 12 months: Apr 2029). Use the date that matches the posting's length.
+     Graduation is Apr 2028 with no more internships. Each 4-month internship term pushes it back one term
+     (4 months: Aug 2028, 8 months: Dec 2028, 12 months: Apr 2029, and so on). Use the date that matches the posting's length.
      Coursework: leave out by default, since most courses already show up as projects below. Add it only when
      a posting asks for coursework that no project or job here shows, as one full line of relevant courses
      from the transcript. -->
 
 - Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 <span class="date">Apr 2028</span>
+  <!-- Bachelor of Computer Science (Co-op) from the University of Toronto, GPA 3.79/4.0 {Apr 2028 | Aug 2028 | Dec 2028 | Apr 2029} -->
 
 ## Experience
 
 *Software Engineer Intern at Microchip Technology, Toronto, ON* <span class="date">May 2025 to Aug 2026</span>
 
-<!-- Title: small wording changes are fine (e.g. Software Developer Intern), but keep the level and the kind of work.
-     The IDE is an Electron desktop app. For embedded, hardware, or FPGA roles, say "FPGAs" instead of "chips".
-     Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia).
-     Drop "as part of a small Agile team" if the posting doesn't mention Agile and the line is needed. -->
+<!-- {Software Engineer | Software Developer} Intern at Microchip Technology, Toronto, ON
+     The IDE is an Electron desktop app.
+     Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia). -->
 
 - Developed a new IDE in TypeScript and Python that customers use to program chips as part of a small Agile team
+  <!-- Developed a new IDE in TypeScript and Python that customers use to program {chips | FPGAs} [as part of a small Agile team] -->
 - Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma mockups in HTML, CSS, and React
 - Integrated Claude Code natively into the IDE so the AI team could add their coding assistant
   <!-- The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
        Native support came with the Eclipse Theia upgrade (v1.65 and later). -->
+- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE extends using object-oriented programming
+  <!-- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE {is built on | extends using object-oriented programming [and dependency injection]}
+       Upstream: 1 merged PR fixing the missing exit confirmation on Windows, plus 2 bug reports. -->
 - Participated in code reviews, incorporating teammates' feedback into my pull requests while also catching bugs and suggesting design improvements in theirs
 - Used AI tools like Claude Code to speed up development, while making sure teammates understood the key changes
+  <!-- Used [generative ]AI tools like Claude Code to speed up development, while making sure teammates understood the key changes -->
 - Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
-- Resolved IDE bugs to improve reliability for customers and Jenkins CI/CD pipeline issues to unblock teammates
-  <!-- The same Jenkins pipelines build the installers that ship to customers.
-       For C/C++, embedded, or developer tools roles: "Resolved IDE bugs, including in the clangd C/C++ and GDB extensions,
-       to improve reliability for customers and Jenkins CI/CD pipeline issues to unblock teammates" -->
+- Fixed IDE bugs to improve reliability for customers and resolved Jenkins CI/CD pipeline issues to unblock teammates
+  <!-- Fixed IDE bugs[, including in the clangd C/C++ and GDB extensions,] to improve reliability for customers and resolved Jenkins CI/CD pipeline issues to unblock teammates
+       The same Jenkins pipelines build the installers that ship to customers. -->
 - Wrote end-to-end tests with Playwright so developers spent less time on manual testing
-  <!-- For QA or testing postings: "automated" and "regression testing" both apply. -->
+  <!-- Wrote [automated] end-to-end [regression] tests with Playwright so developers spent less time on manual testing -->
 
-<!-- More Microchip bullets, for postings that call for them:
+<!-- More Microchip bullets:
 
-     - Wrote documentation and trained customers on new features with each release
-       (Trained both customers and field application engineers (FAEs, who support customers directly).
-       About 3 releases (internal and the early access program).)
+     [- Wrote documentation and trained customers [and field application engineers] on new features with each release]
+       (Field application engineers support customers directly. About 3 releases, internal and early access.)
 
-     - Answered other teams' questions about the IDE and helped with their feature requests
+     [- Answered other teams' questions about the IDE and helped with their feature requests]
        (For about half the internship the team was just me in Toronto and one engineer in Armenia. Other teams came
        to me for general IDE questions; the Armenia engineer handled questions about one specific feature.)
 
-     - Contributed bug fixes to Eclipse Theia, the open-source framework the IDE is built on
-       (Building on Theia is object-oriented programming with dependency injection (InversifyJS): extend one of
-       Theia's base classes, override what's needed, then bind it so requests for the abstract class get our
-       implementation. Use "object-oriented" or "dependency injection" here if a posting asks for them.
-       Upstream: 1 merged PR (eclipse-theia/theia#16439, fixing the missing exit confirmation on Windows) plus bug
-       reports (#16436, #17894).)
+     [- Upgraded Theia and other dependencies to pick up new features and bug fixes, refactoring the codebase to handle breaking changes]
 
-     - Upgraded Theia and other dependencies to pick up new features and bug fixes, refactoring the codebase to handle breaking changes
-       (Theia upgrades: v1.63 to v1.64, then later to v1.68/1.69, which brought in native Claude Code.)
+     [- Added remote SSH support so customers could program hardware on remote [Linux or Windows] servers from their own computers]
 
-     - Added remote SSH support so customers could program hardware on remote servers from their own computers
-       (Servers can be Windows or Linux. Theia's remote SSH copies the IDE backend to the server. Getting it working
-       meant finding the CLI the IDE calls there, setting environment variables, and similar fixes.)
+     [- Completed a debugging tool that lets customers read and write {hardware | peripheral} registers in real time]
+       (Picked up from another engineer and finished support for the first FPGA family, then added a second family later.)
 
-     - Completed a debugging tool that lets customers read and write hardware registers in real time
-       (Picked up from another engineer and finished it. A peripheral register viewer; I also extended it to support
-       newer FPGAs, 2 FPGA families in total. For embedded roles, say "peripheral registers".)
-
-     - Finished a feature that groups log output by processor so it's easier to read
+     [- Finished a feature that groups log output by processor so it's easier to read]
        (Picked up from another engineer and finished it. For chips with multiple processors.)
 
-     - Tracked tasks in Jira, hosted code and pull requests in Bitbucket, and wrote project plans and progress reports in Confluence for management
-       (For postings that ask for Atlassian tools. Keep it last, and drop any tool the posting doesn't mention.) -->
+     [- Tracked tasks in Jira[, hosted code and pull requests in Bitbucket], and wrote project plans and progress reports in Confluence for management] -->
 
 ## Projects
 
-<!-- Cloud: bullets use the names postings use most (AWS, GCP, Azure). Services, if a posting names them:
-     ThreatTrace AI and YouTube Auto Comment ran on Google Cloud Run, and YouTube Auto Comment also used
-     Cloud Scheduler for cron jobs. MultiClock ran on an AWS EC2 Linux VM. Portfoliify ran on Azure (probably Container Apps). -->
+*Sidequest*
 
-*[ThreatTrace AI](https://github.com/BrookMaoDev/ThreatTraceAI)*
+<!-- github.com/UTSCC09/cscc09f26-project-group-24 (private)
+     I also did the PWA support, rate limiting on sign-in, and integration tests. -->
 
-<!-- Training is documented in Jupyter, with data augmentation (random flips and rotations).
-     For ML, AI, deep learning, or computer vision postings, say "convolutional neural network" instead of "machine learning model".
-     Add HTML, CSS, or Bootstrap to the web app part if a posting asks for them. -->
+- Used TypeScript, React, Node.js, Redis, and an Express REST API to build a web app that lets people ask nearby users for help in real life
+  <!-- Used TypeScript, [HTML, CSS, ]React [with Vite], Node.js, Redis [(NoSQL)], and an Express REST API to build a [full-stack ]web app [with two classmates] that lets people ask nearby users for help in real life -->
+- Built an MCP server so AI agents could post questions and read answers on behalf of users
+  <!-- Built an MCP server so {AI agents | LLMs} could post questions and read answers on behalf of users -->
+- Deployed the app using Docker and NGINX on a DigitalOcean Linux VM, supporting HTTPS and HTTP/3, so anyone could use it online
+  <!-- Deployed the app using Docker [and NGINX] on a [DigitalOcean] Linux {VM | virtual machine | droplet}[, supporting {HTTPS | HTTP/3 | HTTPS and HTTP/3},] so anyone could use it online -->
+
+<!-- [- Used OAuth [and JWTs] to let users sign up and sign in with Google so they could skip creating a separate account] -->
+
+*ThreatTrace AI*
+
+<!-- github.com/BrookMaoDev/ThreatTraceAI
+     Training is documented in Jupyter, with data augmentation (random flips and rotations). -->
 
 - Built a machine learning model in Python and TensorFlow that spots malaria in cell images
-- Deployed the model as a web app using JavaScript and a Flask REST API so anyone could test it on their own images
-- Set up a GitHub Actions CI/CD pipeline that builds Docker images and deploys them to GCP
+  <!-- Built a {machine learning model | convolutional neural network} in Python and TensorFlow that spots malaria in cell images -->
+- Deployed the model as a web app using HTML, CSS, JavaScript, and a Flask REST API so anyone could test it on their own images
+  <!-- Deployed the model as a [full-stack ]web app using HTML, CSS, [Bootstrap, ]JavaScript, and a Flask REST API so anyone could test it on their own images -->
+- Set up a CI/CD pipeline with GitHub Actions that automatically builds Docker images on every push so each update was ready to deploy to GCP
+  <!-- Set up a CI/CD pipeline with GitHub Actions that automatically builds Docker images on every push so each update was ready to deploy to {GCP | Google Cloud Run} -->
 
-*[YouTube Auto Comment](https://github.com/BrookMaoDev/YouTubeAutoComment)*
+*YouTube Auto Comment*
 
-<!-- Same deployment as ThreatTrace AI. Reuse its CI/CD bullet here only if ThreatTrace AI isn't on the resume.
-     Users sign in with Google OAuth 2.0 so the app can comment for them; sessions use JWT cookies.
-     For postings that ask for authentication or OAuth: "Added Google sign-in with OAuth 2.0 so the app could
-     comment on users' behalf, keeping sessions in JWT cookies" -->
+<!-- github.com/BrookMaoDev/YouTubeAutoComment -->
 
-- Built a web app with TypeScript, Node.js, an Express REST API, and PostgreSQL that comments on new videos from chosen YouTube channels as soon as they go up
+- Built a web app with TypeScript, Node.js, an Express REST API, and PostgreSQL that monitors chosen YouTube channels and comments on users' behalf as soon as new videos go up
+  <!-- Built a [full-stack ]web app with TypeScript, [HTML, CSS, ]Node.js, an Express REST API, [the YouTube API, ]and PostgreSQL [(relational database)] that monitors chosen YouTube channels and comments on users' behalf as soon as new videos go up -->
+
+<!-- [- Used OAuth [and JWTs] to let users sign up and sign in with Google so the app could comment on their behalf]
+     [- Deployed the app on {GCP | Google Cloud Run}[, with Cloud Scheduler checking for new videos on a timer,] so anyone could use it online] -->
+
+*MultiClock*
+
+<!-- github.com/BrookMaoDev/MultiClock -->
+
+- Built a turn timer for multiplayer board games using React, Node.js, an Express REST API, MongoDB, and Socket.IO WebSockets
+  <!-- Built a [real-time ]turn timer for multiplayer board games using {React, [HTML, CSS, ]Node.js, an Express REST API, MongoDB [(NoSQL)], | the MERN stack} and Socket.IO WebSockets -->
+- Deployed the app using Docker and NGINX on an AWS Linux VM, supporting HTTPS, so anyone could use it online
+  <!-- Deployed the app [through a GitHub Actions CI/CD pipeline ]using Docker [and NGINX] on an AWS Linux {VM | virtual machine | EC2 instance}[, supporting HTTPS,] so anyone could use it online -->
+
+<!-- [- Designed a responsive UI with Tailwind CSS so the app works on both desktop and mobile] -->
+
+*Stock Social Network*
+
+<!-- github.com/BrookMaoDev/StockSocialNetwork (private) -->
+
+- Built a command-line app with C++ and PostgreSQL that simulates a stock brokerage
+  <!-- Built a command-line app with C++ and PostgreSQL [(relational database)] that simulates a stock brokerage -->
+
+<!-- [- Designed the database schema from an ER diagram, normalizing tables to keep data consistent] -->
+
+*Toronto Asian Art Museum Mobile App*
+
+<!-- github.com/BrookMaoDev/SoftwareDesignFinalProject
+     The app follows Model-View-Presenter. -->
+
+- Built an Android app with Java and Firebase for managing a museum's artifact collection
+  <!-- Built an Android app with Java and Firebase [Realtime Database] for managing a museum's artifact collection -->
+- Led a team of 6 as Scrum Master by running meetings and sprint planning, earning a 10/10 peer evaluation score
+- Used object-oriented design patterns to keep the code maintainable
+  <!-- Used object-oriented design patterns [like Singleton and Adapter] to keep the code maintainable -->
+- Fixed bugs for teammates so the team delivered every requirement on time
+
+<!-- [- Wrote unit tests with JUnit and Mockito for the login screen] -->
+
+*VS Code Contributions*
+
+<!-- github.com/microsoft/vscode/issues?q=involves:BrookMaoDev -->
+
+- Reported UI issues in Microsoft's open-source VS Code repository and contributed fixes in TypeScript and CSS to improve the user experience
+
+*Mars Weather Data Pipeline*
+
+<!-- github.com/BrookMaoDev/ETLPipeline -->
+
+- Built a data pipeline in Go that loads Mars weather data from NASA's API into Google Cloud Storage and BigQuery so Power BI could use it to create weather reports
+  <!-- Built {a data | an ETL} pipeline in Go that loads Mars weather data from NASA's API into {Google Cloud Storage and BigQuery | GCP} so Power BI could use it to create weather reports -->
+- Added an API endpoint that runs the pipeline on demand to keep the data fresh
+
+*Portfoliify*
+
+<!-- github.com/BrookMaoDev/Portfoliify -->
+
+- Built an online profile maker using PHP, Apache, MySQL, and JavaScript
+  <!-- Built an online profile maker using {PHP, Apache, MySQL [(relational database)], [HTML, CSS, ]and JavaScript | the LAMP stack and JavaScript} -->
+- Deployed the app in Docker containers on Azure so anyone could use it online
+  <!-- Deployed the app [through a GitHub Actions CI/CD pipeline ]in Docker containers on {Azure | Azure Container Apps} so anyone could use it online -->
+
+*Data Analysis with Python Certification (freeCodeCamp)*
+
+<!-- freecodecamp.org/certification/brookmaodev/data-analysis-with-python-v7 (the certificate page, which links to my solutions for the 5 projects) -->
+
+- Analyzed and visualized real datasets using pandas, NumPy, SciPy, Matplotlib, and seaborn
+
+*Path Tracer*
+
+<!-- github.com/BrookMaoDev/PathTracer -->
+
+- Built a path tracer in C that renders photorealistic images by simulating how light bounces
+  <!-- Built a [multithreaded ]path tracer in C [with OpenMP ]that renders photorealistic images by simulating {how light bounces | light} -->
+
+<!-- [- Reduced image noise with importance sampling and explicit light sampling, so images came out clean with far fewer samples]
+     [- Added depth of field, {metal materials | complex BRDFs like GGX}, and dispersion that splits light into rainbows] -->
+
+*Ray Tracer*
+
+<!-- github.com/BrookMaoDev/RayTracer
+     Also has reflections, soft shadows, refraction through glass, Phong shading, antialiasing, and texture, normal, and alpha maps. -->
+
+- Built a multithreaded ray tracer in C that renders 3D scenes with realistic lighting
+  <!-- Built a [{recursive | multithreaded} ]ray tracer in C that renders 3D scenes with realistic lighting -->
+- Used a tree data structure to organize objects in scenes so images render faster
+  <!-- Used a {tree data structure | bounding volume hierarchy} to organize objects in scenes so images render faster -->
+
+<!-- [- Parallelized rendering with a POSIX thread pool whose workers take rows from a shared atomic counter, so no core sits idle] -->
+
+*Concurrent System Monitor*
+
+<!-- github.com/BrookMaoDev/ConcurrentSystemMonitor -->
+
+- Built a Linux command-line tool in C that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process
+  <!-- Built a Linux command-line tool {in C | with C and Make} that graphs CPU and memory use over time in the terminal, collecting each metric concurrently in its own process -->
+
+*3D Rendering Engine*
+
+<!-- github.com/BrookMaoDev/3DRenderingEngine. Built with Make. -->
+
+- Built an object-oriented C++ program that renders 3D shapes like cubes and pyramids
+
+<!-- [- Added zoom, pan, and rotation using linear algebra so users can view shapes from any angle]
+     Swap "linear algebra" for whatever math the posting asks for. The Path Tracer and Ray Tracer use linear algebra too,
+     and the Path Tracer also uses probability and Monte Carlo integration.
+
+     [- Used GDB for debugging, Valgrind to find memory leaks, Callgrind and KCachegrind for profiling, and Cppcheck for static analysis]
+     Keep only the tools the posting asks for. This fits the C projects too, minus Cppcheck. -->
+
+*Robot Localizer*
+
+<!-- github.com/BrookMaoDev/RobotLocalizer -->
+
+- Built and programmed a LEGO EV3 robot in C that figures out where it is on a map and drives to a destination
+  <!-- Built and programmed a [LEGO EV3] robot in C [on a team of 3] that figures out where it is on a map [using {probabilistic | Bayesian | Markov} localization] and drives to a destination -->
+
+<!-- [- Improved the color sensor's accuracy with white balancing and averaging] -->
+
+*Robot Soccer*
+
+<!-- github.com/LoveIiei/RobotSoccer -->
+
+- Built and programmed a LEGO EV3 robot in C to play soccer
+  <!-- Built and programmed a [LEGO EV3] robot in C [on a team of 3 ]to play soccer[ using a finite state machine] -->
+
+*MazeWorld*
+
+<!-- github.com/BrookMaoDev/MazeWorld. Team of 2. -->
+
+- Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze
+  <!-- Implemented a particle filter in C that lets a simulated Webots robot locate itself in a maze[ from its lidar scans] -->
+
+*Tetris*
+
+<!-- github.com/BrookMaoDev/Tetris. Made with a partner. -->
+
+- Built Tetris in MIPS assembly
+  <!-- Built Tetris in [MIPS ]assembly[, using memory-mapped I/O to draw on a bitmap display and read the keyboard] -->
+
+## Interests
+
+<!-- Optional. Use it for quant firms, gaming or chess companies, startups, or when there's spare room. -->
+
+- Chess: National Master (CFC and USCF), FIDE 2269 and CFC 2472, two-time Canadian University Chess Championship winner with the University of Toronto team
