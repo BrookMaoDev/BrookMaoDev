@@ -48,7 +48,8 @@ _Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="dat
 - Contributed bug fixes to Eclipse Theia, the open-source framework the IDE extends using object-oriented programming
   <!-- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE {is built on | extends using object-oriented programming [and dependency injection]}
        github.com/eclipse-theia/theia/issues?q=involves:BrookMaoDev -->
-- Participated in code reviews, incorporating teammates' feedback into my pull requests while also catching bugs and suggesting design improvements in theirs
+- Participated in code reviews, incorporating teammates' feedback into my pull requests
+  <!-- Participated in code reviews, incorporating teammates' feedback into my pull requests[ while also catching bugs and suggesting design improvements in theirs] -->
 - Used AI tools like Claude Code to speed up development, while making sure teammates understood the key changes
   <!-- Used [generative ]AI tools like Claude Code to speed up development, while making sure teammates understood the key changes -->
 - Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
