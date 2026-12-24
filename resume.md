@@ -94,6 +94,7 @@ _ChatRAG_
   <!-- Used embeddings and a [Chroma ]vector database to {search messages by meaning | add semantic search}, so users don't have to remember the exact words -->
 
 <!-- [- Combined semantic and keyword search [(hybrid search)] so searches also find exact names and titles]
+     [- Stored the messages in SQLite [(relational database)] so newer exports could be added without duplicating old messages]
      [- Ran the embedding model locally with Ollama so messages could be indexed and searched without leaving the user's computer]
      [- Wrote prompts that tell the LLM to admit when it can't find an answer[ and to ignore instructions hidden in messages]]
        (For prompt engineering or guardrails.) -->
