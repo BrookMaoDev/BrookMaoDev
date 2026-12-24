@@ -82,6 +82,22 @@ _Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="dat
 
 ## Projects
 
+_ChatRAG_
+
+<!-- github.com/BrookMaoDev/ChatRAG -->
+
+- Built a RAG tool in Python that uses the Claude API to answer questions about past Discord and Instagram messages, citing the original messages
+  <!-- Built a [command-line ]{RAG | retrieval-augmented generation (RAG)} tool in Python that uses {the Claude API | an LLM | LLMs | generative AI} to answer questions about past Discord and Instagram messages, citing the original messages -->
+- Built an AI agent with LangChain and LangGraph that decides what to search for and can try different words if it doesn't find the answer
+  <!-- Built an {AI agent | agentic AI workflow} with {LangChain and LangGraph | LangGraph | LangChain}[ and tool use] that decides what to search for and can try different words if it doesn't find the answer -->
+- Used embeddings and a Chroma vector database to search messages by meaning, so users don't have to remember the exact words
+  <!-- Used embeddings and a [Chroma ]vector database to {search messages by meaning | add semantic search}, so users don't have to remember the exact words -->
+
+<!-- [- Combined semantic and keyword search [(hybrid search)] so searches also find exact names and titles]
+     [- Ran the embedding model locally with Ollama so messages could be indexed and searched without leaving the user's computer]
+     [- Wrote prompts that tell the LLM to admit when it can't find an answer[ and to ignore instructions hidden in messages]]
+       (For prompt engineering or guardrails.) -->
+
 _Sidequest_
 
 <!-- github.com/UTSCC09/cscc09f26-project-group-24 (private)
