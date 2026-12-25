@@ -39,7 +39,7 @@ _Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="dat
 <!-- {Software Engineer | Software Developer} Intern at Microchip Technology, Toronto, ON
      Team was 2 to 5 engineers. For about 8 months it was just 2, and I was the only one in Toronto (the other was in Armenia). -->
 
-- Developed a new IDE in TypeScript and Python that customers use to program chips as part of a small Agile team
+- Developed a new IDE in TypeScript and Python that customers use to program chips
   <!-- Developed a new [Electron ]IDE in TypeScript and Python that customers use to program {chips | FPGAs} [as part of a small Agile team] -->
 - Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma mockups in HTML, CSS, and React
 - Integrated Claude Code natively into the IDE so the AI team could add their coding assistant
