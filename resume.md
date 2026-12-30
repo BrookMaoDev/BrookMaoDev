@@ -9,7 +9,7 @@
      These are examples, not limits. Any keyword or bullet can be added, dropped, or reworded to fit a posting, as long as it stays true.
      The visible bullet is the default version. When picking from {x | y}, pick what best matches the posting's keywords.
      Cut words the posting doesn't ask for unless they're still worth keeping and don't feel like clutter to the recruiter (who may not be technical).
-     An optional keyword in parentheses, like (NoSQL), only needs to appear once on the whole resume. -->
+     An optional keyword in parentheses, like (NoSQL), only needs to appear once per tool. -->
 
 # Brook Mao
 
@@ -42,16 +42,17 @@ _Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="dat
 - Developed a new IDE in TypeScript and Python that customers use to program chips
   <!-- Developed a new [Electron ]IDE in TypeScript and Python that customers use to program {chips | FPGAs} [as part of a small Agile team] -->
 - Improved the IDE's UI/UX by acting on customer feedback and implementing the design team's Figma mockups in HTML, CSS, and React
-- Integrated Claude Code natively into the IDE so the AI team could add their coding assistant
-  <!-- The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
+- Integrated Claude Code into the IDE so the AI team could add their own coding assistant specialized for chip programming
+  <!-- Integrated Claude Code[, an agentic AI tool,] into the IDE so the AI team could add their own coding assistant[ specialized for chip programming]
+       The other team's assistant is for SmartHLS (Microchip's high-level synthesis tool) and is built on Claude Code.
        Native support came with the Eclipse Theia upgrade (v1.65 and later). -->
 - Contributed bug fixes to Eclipse Theia, the open-source framework the IDE extends using object-oriented programming
   <!-- Contributed bug fixes to Eclipse Theia, the open-source framework the IDE {is built on | extends using object-oriented programming [and dependency injection]}
        github.com/eclipse-theia/theia/issues?q=involves:BrookMaoDev -->
 - Participated in code reviews, incorporating teammates' feedback into my pull requests
   <!-- Participated in code reviews, incorporating teammates' feedback into my pull requests[ while also catching bugs and suggesting design improvements in theirs] -->
-- Used AI tools like Claude Code to speed up development, while making sure teammates understood the key changes
-  <!-- Used [generative ]AI tools like Claude Code to speed up development, while making sure teammates understood the key changes -->
+- Used AI tools like Claude Code to speed up development, while reviewing their output and making sure teammates understood the key changes
+  <!-- Used [generative ]AI tools like Claude Code to speed up development, while [reviewing their output and ]making sure teammates understood the key changes -->
 - Ported the team's Linux development workflow (Git, Docker, Bash, Make) to PowerShell, then walked teammates through it so everyone could debug Windows-specific issues locally
 - Fixed IDE bugs to improve reliability for customers and resolved Jenkins CI/CD pipeline issues to unblock teammates
   <!-- Fixed IDE bugs[, including in the clangd C/C++ and GDB extensions,] to improve reliability for customers and resolved Jenkins CI/CD pipeline issues to unblock teammates
@@ -73,7 +74,8 @@ _Software Engineer Intern at Microchip Technology, Toronto, ON_ <span class="dat
      [- Added remote SSH support so customers could program hardware on remote [Linux or Windows] servers from their own computers]
 
      [- Completed a debugging tool that lets customers read and write {hardware | peripheral} registers in real time]
-       (Picked up from another engineer and finished support for the first FPGA family, then added a second family later.)
+       (For a posting that asks for ownership: Took ownership of an unfinished tool for debugging chips and completed it for customers.
+       Picked up from another engineer and finished support for the first FPGA family, then added a second family later.)
 
      [- Finished a feature that groups the chip's {serial | UART} output by processor so it's easier to read]
        (Picked up from another engineer and finished it. For chips with multiple processors.)
@@ -88,8 +90,8 @@ _ChatRAG_
 
 - Built a RAG tool in Python that uses the Claude API to answer questions about past Discord and Instagram messages, citing the original messages
   <!-- Built a [command-line ]{RAG | retrieval-augmented generation (RAG)} tool in Python that uses {the Claude API | an LLM | LLMs | generative AI} to answer questions about past Discord and Instagram messages, citing the original messages -->
-- Built an AI agent with LangChain and LangGraph that decides what to search for and can try different words if it doesn't find the answer
-  <!-- Built an {AI agent | agentic AI workflow} with {LangChain and LangGraph | LangGraph | LangChain}[ and tool use] that decides what to search for and can try different words if it doesn't find the answer -->
+- Built an AI agent with LangChain and LangGraph that decides what to search for and tries new search terms if it doesn't find the answer
+  <!-- Built an {AI agent | agentic AI workflow} with {LangChain and LangGraph | LangGraph | LangChain}[ and tool use] that decides what to search for and tries new search terms if it doesn't find the answer -->
 - Used embeddings and a Chroma vector database to search messages by meaning, so users don't have to remember the exact words
   <!-- Used embeddings and a [Chroma ]vector database to {search messages by meaning | add semantic search}, so users don't have to remember the exact words -->
 
